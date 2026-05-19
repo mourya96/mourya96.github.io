@@ -1,0 +1,10 @@
+pub mod navbar;
+pub mod hero;
+pub mod about;
+pub mod projects;
+pub mod skills;
+pub mod blog;
+pub mod post;
+pub mod contact;
+pub mod footer;
+pub mod blog_preview;
